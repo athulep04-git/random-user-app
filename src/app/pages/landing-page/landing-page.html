@@ -1,0 +1,59 @@
+<div id="bg">
+
+  @if (istrue) {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card shadow-lg border-0 text-center p-4 user-card">
+
+      <div class="mb-3 d-flex justify-content-center">
+          <img
+            [src]="image"
+            class="rounded-circle border border-3 border-primary"
+            width="130"
+            height="130"
+            alt="User Image"
+          >
+        </div>
+
+        <h3 class="fw-bold text-primary mb-1">
+           {{ firstName }} {{ lastName }}
+        </h3>
+
+        <small class="text-muted mb-3 d-block">
+          {{ country }}
+        </small>
+
+
+        <div class="text-start mt-3 mb-4 px-3">
+          <p class="mb-1"><strong>Email:</strong> {{ email }}</p>
+          <p class="mb-1"><strong>Gender:</strong> {{ gender }}</p>
+          <p class="mb-1"><strong>Age:</strong> {{ age }}</p>
+          <p class="mb-1"><strong>Phone:</strong> {{ phone }}</p>
+        </div>
+        <button class="btn btn-primary btn-lg w-100" (click)="btnclick()">
+            Load Next User
+        </button>
+
+      </div>
+    </div>
+  }
+
+  @else {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card shadow-lg border-0 text-center p-4 start-card">
+        <div class="d-flex justify-content-center mb-4">
+          <img
+            src="https://media0.giphy.com/media/RF6b1JMjU9MUAsDz3C/giphy.gif"
+            class="rounded"
+            width="220"
+          >
+        </div>
+
+        <button class="btn btn-primary btn-lg w-100" (click)="btnclick()">
+        Start
+        </button>
+
+      </div>
+    </div>
+  }
+
+</div>

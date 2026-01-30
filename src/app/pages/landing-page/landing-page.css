@@ -1,0 +1,22 @@
+/* Orange background */
+#bg {
+  background: linear-gradient(135deg, #fbd8a3, #ffb74d);
+}
+
+.card {
+  border-radius: 16px;
+  max-width: 430px;
+  width: 100%;
+}
+
+.user-card {
+  background-color: #ffffff;
+}
+
+.start-card {
+  background-color: #fff3e0;
+}
+
+img {
+  object-fit: cover;
+}
